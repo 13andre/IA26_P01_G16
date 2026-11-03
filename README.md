@@ -2,8 +2,6 @@
 
 **Grupo 16** · Inteligência Artificial 2026-27
 
-Repositório (GitHub, privado): https://github.com/13andre/IA26_P01_G16
-
 ## Ficheiros
 - `Proj01.ipynb` — notebook principal (introdução, resumo da EDA, problema e abordagem, implementação, resultados e conclusão)
 - `EDA.ipynb` — análise exploratória de dados
